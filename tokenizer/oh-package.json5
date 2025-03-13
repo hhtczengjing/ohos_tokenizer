@@ -1,0 +1,14 @@
+{
+  "name": "@devzeng/tokenizer",
+  "version": "0.1.0",
+  "description": "Tokenizer based on cppjieba for HarmonyOS.",
+  "main": "Index.ets",
+  "author": "zengjing <hhtczengjing@gmail.com>",
+  "keywords": ["cppjieba", "jieba", "tokenizer", "segment"],
+  "homepage": "https://github.com/hhtczengjing/ohos_tokenizer",
+  "repository": "https://github.com/hhtczengjing/ohos_tokenizer.git",
+  "license": "MIT",
+  "dependencies": {
+    "libtokenizer.so": "file:./src/main/cpp/types/libtokenizer"
+  }
+}
